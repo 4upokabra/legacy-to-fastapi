@@ -1,0 +1,46 @@
+name: Migration rehearsal
+
+# The whole migration on the compose stack: shadow, canary, rollback,
+# recalculation and reconciliation. Evidence goes to the job summary and
+# the "rehearsal" artifact.
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["ratings/**", "legacy/**", "deploy/**", "scripts/**", "docker-compose.yml"]
+
+jobs:
+  rehearsal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .
+      - run: ./scripts/rehearsal.sh
+      - name: Summary
+        if: always()
+        run: |
+          {
+            echo "## Shadow"; cat results/shadow-report.md 2>/dev/null
+            echo; echo "## Traffic by step"
+            echo '| Step | Served by | Statuses |'; echo '|---|---|---|'
+            for f in results/traffic-*.json; do
+              python -c "import json,sys; r=json.load(open(sys.argv[1])); print(f\"| {sys.argv[1][16:-5]} | {r['by_route']} | {r['by_status']} |\")" "$f"
+            done
+            echo; echo "## Rollback"; cat results/rollback.json
+            echo; echo "## Reconciliation"
+            for f in results/reconcile-*.json; do
+              python -c "import json,sys; r=json.load(open(sys.argv[1])); print(f\"- {sys.argv[1][8:-5]}: legacy {r['legacy_rows']}, new {r['new_rows']}, differences {r['differences']}\")" "$f"
+            done
+          } >> "$GITHUB_STEP_SUMMARY"
+      - if: failure()
+        run: docker compose logs --tail=100
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: rehearsal
+          path: results/
