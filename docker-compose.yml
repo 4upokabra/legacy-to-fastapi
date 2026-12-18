@@ -1,0 +1,56 @@
+x-db: &db-url postgresql://${POSTGRES_USER:-ratings}:${POSTGRES_PASSWORD:-ratings}@postgres:5432/ratings
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: ${POSTGRES_USER:-ratings}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-ratings}
+      POSTGRES_DB: ratings
+    ports: ["5432:5432"]
+    volumes:
+      # the legacy schema, as it is in production
+      - ./sql/legacy:/docker-entrypoint-initdb.d:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER}"]
+      interval: 2s
+      retries: 30
+
+  # Fills `videos` with production-like data (one-shot).
+  seed:
+    build: .
+    command: ["python", "-m", "ratings.seed"]
+    environment:
+      RATINGS_DATABASE_URL: *db-url
+    depends_on:
+      postgres: {condition: service_healthy}
+    restart: "no"
+
+  legacy:
+    build: ./legacy
+    environment:
+      DATABASE_URL: *db-url
+    ports: ["3001:3000"]
+    depends_on:
+      postgres: {condition: service_healthy}
+
+  new:
+    build: .
+    environment:
+      RATINGS_DATABASE_URL: *db-url
+      RATINGS_LEGACY_URL: http://legacy:3000
+      RATINGS_DUAL_WRITE: ${RATINGS_DUAL_WRITE:-false}
+    ports: ["8001:8000"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      legacy: {condition: service_started}
+
+  nginx:
+    image: nginx:1.27-alpine
+    ports: ["8080:80"]
+    volumes:
+      - ./deploy/nginx/nginx.conf:/etc/nginx/nginx.conf:ro
+      - ./deploy/nginx/routing.conf:/etc/nginx/routing.conf:ro
+    depends_on:
+      legacy: {condition: service_healthy}
+      new: {condition: service_healthy}
