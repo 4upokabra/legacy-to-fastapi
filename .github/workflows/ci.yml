@@ -10,6 +10,19 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - run: ruff format --check .
+      - run: mypy ratings
+
   golden-master:
     # The golden outputs must come from the legacy code itself, not from the port.
     runs-on: ubuntu-latest
@@ -20,3 +33,26 @@ jobs:
           perl -v | head -2
           perl legacy/bin/golden.pl < tests/golden/inputs.json > /tmp/outputs.json
           diff -u tests/golden/outputs.json /tmp/outputs.json
+
+  test:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: ratings
+          POSTGRES_PASSWORD: ratings
+          POSTGRES_DB: ratings
+        ports: ["5432:5432"]
+        options: --health-cmd "pg_isready -U ratings" --health-interval 2s --health-retries 30
+    env:
+      DATABASE_URL: postgresql://ratings:ratings@localhost:5432/ratings
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e ".[dev]"
+      - run: psql "$DATABASE_URL" -f sql/legacy/001_schema.sql
+      - run: pytest -q
