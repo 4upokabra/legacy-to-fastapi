@@ -1,0 +1,6168 @@
+[
+   {
+      "case" : 0,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "v_zero"
+   },
+   {
+      "case" : 1,
+      "rating" : -0.19,
+      "tier" : "cold",
+      "video_id" : "v_null_likes"
+   },
+   {
+      "case" : 2,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "v_missing"
+   },
+   {
+      "case" : 3,
+      "rating" : 15.03,
+      "tier" : "hot",
+      "video_id" : null
+   },
+   {
+      "case" : 4,
+      "rating" : -36.34,
+      "tier" : "cold",
+      "video_id" : "v_comma"
+   },
+   {
+      "case" : 5,
+      "rating" : 1.42,
+      "tier" : "warm",
+      "video_id" : "v_spaces"
+   },
+   {
+      "case" : 6,
+      "rating" : 3.48,
+      "tier" : "warm",
+      "video_id" : "v_suffix"
+   },
+   {
+      "case" : 7,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "v_text"
+   },
+   {
+      "case" : 8,
+      "rating" : 2.04,
+      "tier" : "warm",
+      "video_id" : "v_float_str"
+   },
+   {
+      "case" : 9,
+      "rating" : 1.88,
+      "tier" : "warm",
+      "video_id" : "v_exp"
+   },
+   {
+      "case" : 10,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "v_hex"
+   },
+   {
+      "case" : 11,
+      "rating" : 0.23,
+      "tier" : "cold",
+      "video_id" : "v_signed"
+   },
+   {
+      "case" : 12,
+      "rating" : 30.06,
+      "tier" : "hot",
+      "video_id" : "v_bots"
+   },
+   {
+      "case" : 13,
+      "rating" : -0.48,
+      "tier" : "cold",
+      "video_id" : "v_spiral"
+   },
+   {
+      "case" : 14,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "v_equal"
+   },
+   {
+      "case" : 15,
+      "rating" : 4.37,
+      "tier" : "warm",
+      "video_id" : "v_age_5_99"
+   },
+   {
+      "case" : 16,
+      "rating" : 2.9,
+      "tier" : "warm",
+      "video_id" : "v_age_6"
+   },
+   {
+      "case" : 17,
+      "rating" : 34.91,
+      "tier" : "hot",
+      "video_id" : "v_age_negative"
+   },
+   {
+      "case" : 18,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "v_age_old"
+   },
+   {
+      "case" : 19,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_launch"
+   },
+   {
+      "case" : 20,
+      "rating" : 238.64,
+      "tier" : "hot",
+      "video_id" : "promo_hot"
+   },
+   {
+      "case" : 21,
+      "rating" : -0.18,
+      "tier" : "cold",
+      "video_id" : "PROMO_upper"
+   },
+   {
+      "case" : 22,
+      "rating" : -0.18,
+      "tier" : "cold",
+      "video_id" : "xpromo_"
+   },
+   {
+      "case" : 23,
+      "error" : "Can't take log of 0",
+      "video_id" : "v_neg_views"
+   },
+   {
+      "case" : 24,
+      "error" : "Can't take log of -4",
+      "video_id" : "v_neg_views_str"
+   },
+   {
+      "case" : 25,
+      "rating" : -8.68,
+      "tier" : "cold",
+      "video_id" : "v_neg_views_small"
+   },
+   {
+      "case" : 26,
+      "rating" : -63.85,
+      "tier" : "cold",
+      "video_id" : "v_trunc_neg"
+   },
+   {
+      "case" : 27,
+      "rating" : 318.66,
+      "tier" : "hot",
+      "video_id" : "v_big"
+   },
+   {
+      "case" : 28,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_0"
+   },
+   {
+      "case" : 29,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_1"
+   },
+   {
+      "case" : 30,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_2"
+   },
+   {
+      "case" : 31,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_3"
+   },
+   {
+      "case" : 32,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_4"
+   },
+   {
+      "case" : 33,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_5"
+   },
+   {
+      "case" : 34,
+      "rating" : -28.46,
+      "tier" : "cold",
+      "video_id" : "vid_6"
+   },
+   {
+      "case" : 35,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_7"
+   },
+   {
+      "case" : 36,
+      "rating" : 0.83,
+      "tier" : "cold",
+      "video_id" : "vid_8"
+   },
+   {
+      "case" : 37,
+      "rating" : 2.22,
+      "tier" : "warm",
+      "video_id" : "vid_9"
+   },
+   {
+      "case" : 38,
+      "rating" : 0.16,
+      "tier" : "cold",
+      "video_id" : "vid_10"
+   },
+   {
+      "case" : 39,
+      "rating" : 0.06,
+      "tier" : "cold",
+      "video_id" : "vid_11"
+   },
+   {
+      "case" : 40,
+      "rating" : -0.81,
+      "tier" : "cold",
+      "video_id" : "vid_12"
+   },
+   {
+      "case" : 41,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_13"
+   },
+   {
+      "case" : 42,
+      "rating" : -6.73,
+      "tier" : "cold",
+      "video_id" : "vid_14"
+   },
+   {
+      "case" : 43,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_15"
+   },
+   {
+      "case" : 44,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_16"
+   },
+   {
+      "case" : 45,
+      "rating" : 0.27,
+      "tier" : "cold",
+      "video_id" : "vid_17"
+   },
+   {
+      "case" : 46,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_18"
+   },
+   {
+      "case" : 47,
+      "rating" : -3.07,
+      "tier" : "cold",
+      "video_id" : "vid_19"
+   },
+   {
+      "case" : 48,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_20"
+   },
+   {
+      "case" : 49,
+      "rating" : -0.63,
+      "tier" : "cold",
+      "video_id" : "vid_21"
+   },
+   {
+      "case" : 50,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_22"
+   },
+   {
+      "case" : 51,
+      "rating" : 0.42,
+      "tier" : "cold",
+      "video_id" : "vid_23"
+   },
+   {
+      "case" : 52,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_24"
+   },
+   {
+      "case" : 53,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_25"
+   },
+   {
+      "case" : 54,
+      "rating" : 0.11,
+      "tier" : "cold",
+      "video_id" : "vid_26"
+   },
+   {
+      "case" : 55,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_27"
+   },
+   {
+      "case" : 56,
+      "rating" : -692780.62,
+      "tier" : "cold",
+      "video_id" : "vid_28"
+   },
+   {
+      "case" : 57,
+      "rating" : 0.06,
+      "tier" : "cold",
+      "video_id" : "vid_29"
+   },
+   {
+      "case" : 58,
+      "rating" : 23.32,
+      "tier" : "hot",
+      "video_id" : "vid_30"
+   },
+   {
+      "case" : 59,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_31"
+   },
+   {
+      "case" : 60,
+      "rating" : -0.15,
+      "tier" : "cold",
+      "video_id" : "vid_32"
+   },
+   {
+      "case" : 61,
+      "rating" : -1.52,
+      "tier" : "cold",
+      "video_id" : "vid_33"
+   },
+   {
+      "case" : 62,
+      "rating" : 0.26,
+      "tier" : "cold",
+      "video_id" : "vid_34"
+   },
+   {
+      "case" : 63,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_35"
+   },
+   {
+      "case" : 64,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_36"
+   },
+   {
+      "case" : 65,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_37"
+   },
+   {
+      "case" : 66,
+      "rating" : 0.8,
+      "tier" : "cold",
+      "video_id" : "vid_38"
+   },
+   {
+      "case" : 67,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_39"
+   },
+   {
+      "case" : 68,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_40"
+   },
+   {
+      "case" : 69,
+      "rating" : 2.23,
+      "tier" : "warm",
+      "video_id" : "vid_41"
+   },
+   {
+      "case" : 70,
+      "rating" : -3.37,
+      "tier" : "cold",
+      "video_id" : "vid_42"
+   },
+   {
+      "case" : 71,
+      "rating" : -0.18,
+      "tier" : "cold",
+      "video_id" : "vid_43"
+   },
+   {
+      "case" : 72,
+      "rating" : 1.57,
+      "tier" : "warm",
+      "video_id" : "vid_44"
+   },
+   {
+      "case" : 73,
+      "rating" : -2.56,
+      "tier" : "cold",
+      "video_id" : "vid_45"
+   },
+   {
+      "case" : 74,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_46"
+   },
+   {
+      "case" : 75,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_47"
+   },
+   {
+      "case" : 76,
+      "rating" : 4.43,
+      "tier" : "warm",
+      "video_id" : "vid_48"
+   },
+   {
+      "case" : 77,
+      "rating" : 12.72,
+      "tier" : "hot",
+      "video_id" : "vid_49"
+   },
+   {
+      "case" : 78,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_50"
+   },
+   {
+      "case" : 79,
+      "rating" : 0.15,
+      "tier" : "cold",
+      "video_id" : "vid_51"
+   },
+   {
+      "case" : 80,
+      "rating" : 0.07,
+      "tier" : "cold",
+      "video_id" : "vid_52"
+   },
+   {
+      "case" : 81,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_53"
+   },
+   {
+      "case" : 82,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_54"
+   },
+   {
+      "case" : 83,
+      "rating" : 0.13,
+      "tier" : "cold",
+      "video_id" : "vid_55"
+   },
+   {
+      "case" : 84,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_56"
+   },
+   {
+      "case" : 85,
+      "rating" : 0.51,
+      "tier" : "cold",
+      "video_id" : "vid_57"
+   },
+   {
+      "case" : 86,
+      "rating" : 0.45,
+      "tier" : "cold",
+      "video_id" : "vid_58"
+   },
+   {
+      "case" : 87,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_59"
+   },
+   {
+      "case" : 88,
+      "rating" : -40.54,
+      "tier" : "cold",
+      "video_id" : "vid_60"
+   },
+   {
+      "case" : 89,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_61"
+   },
+   {
+      "case" : 90,
+      "rating" : -2.73,
+      "tier" : "cold",
+      "video_id" : "vid_62"
+   },
+   {
+      "case" : 91,
+      "rating" : 0.11,
+      "tier" : "cold",
+      "video_id" : "vid_63"
+   },
+   {
+      "case" : 92,
+      "rating" : 1.3,
+      "tier" : "warm",
+      "video_id" : "vid_64"
+   },
+   {
+      "case" : 93,
+      "rating" : -3.11,
+      "tier" : "cold",
+      "video_id" : "vid_65"
+   },
+   {
+      "case" : 94,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_66"
+   },
+   {
+      "case" : 95,
+      "rating" : 1.29,
+      "tier" : "warm",
+      "video_id" : "vid_67"
+   },
+   {
+      "case" : 96,
+      "rating" : 15.37,
+      "tier" : "hot",
+      "video_id" : "vid_68"
+   },
+   {
+      "case" : 97,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_69"
+   },
+   {
+      "case" : 98,
+      "rating" : -0.07,
+      "tier" : "cold",
+      "video_id" : "vid_70"
+   },
+   {
+      "case" : 99,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_71"
+   },
+   {
+      "case" : 100,
+      "rating" : 7.98,
+      "tier" : "hot",
+      "video_id" : "vid_72"
+   },
+   {
+      "case" : 101,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_73"
+   },
+   {
+      "case" : 102,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_74"
+   },
+   {
+      "case" : 103,
+      "rating" : 3.18,
+      "tier" : "warm",
+      "video_id" : "vid_75"
+   },
+   {
+      "case" : 104,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_76"
+   },
+   {
+      "case" : 105,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_77"
+   },
+   {
+      "case" : 106,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_78"
+   },
+   {
+      "case" : 107,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_79"
+   },
+   {
+      "case" : 108,
+      "rating" : 3.1,
+      "tier" : "warm",
+      "video_id" : "vid_80"
+   },
+   {
+      "case" : 109,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_81"
+   },
+   {
+      "case" : 110,
+      "rating" : 2.18,
+      "tier" : "warm",
+      "video_id" : "vid_82"
+   },
+   {
+      "case" : 111,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_83"
+   },
+   {
+      "case" : 112,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_84"
+   },
+   {
+      "case" : 113,
+      "rating" : 0.2,
+      "tier" : "cold",
+      "video_id" : "vid_85"
+   },
+   {
+      "case" : 114,
+      "rating" : 0.5,
+      "tier" : "cold",
+      "video_id" : "vid_86"
+   },
+   {
+      "case" : 115,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_87"
+   },
+   {
+      "case" : 116,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_88"
+   },
+   {
+      "case" : 117,
+      "rating" : 1.08,
+      "tier" : "warm",
+      "video_id" : "vid_89"
+   },
+   {
+      "case" : 118,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_90"
+   },
+   {
+      "case" : 119,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_91"
+   },
+   {
+      "case" : 120,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_92"
+   },
+   {
+      "case" : 121,
+      "rating" : 7.02,
+      "tier" : "hot",
+      "video_id" : "promo_93"
+   },
+   {
+      "case" : 122,
+      "rating" : 2.46,
+      "tier" : "warm",
+      "video_id" : "vid_94"
+   },
+   {
+      "case" : 123,
+      "rating" : -0.94,
+      "tier" : "cold",
+      "video_id" : "vid_95"
+   },
+   {
+      "case" : 124,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_96"
+   },
+   {
+      "case" : 125,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_97"
+   },
+   {
+      "case" : 126,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_98"
+   },
+   {
+      "case" : 127,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_99"
+   },
+   {
+      "case" : 128,
+      "rating" : 2.49,
+      "tier" : "warm",
+      "video_id" : "vid_100"
+   },
+   {
+      "case" : 129,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_101"
+   },
+   {
+      "case" : 130,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_102"
+   },
+   {
+      "case" : 131,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_103"
+   },
+   {
+      "case" : 132,
+      "rating" : 0.04,
+      "tier" : "cold",
+      "video_id" : "vid_104"
+   },
+   {
+      "case" : 133,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_105"
+   },
+   {
+      "case" : 134,
+      "rating" : 0.31,
+      "tier" : "cold",
+      "video_id" : "vid_106"
+   },
+   {
+      "case" : 135,
+      "rating" : 0.38,
+      "tier" : "cold",
+      "video_id" : "vid_107"
+   },
+   {
+      "case" : 136,
+      "rating" : 1.88,
+      "tier" : "warm",
+      "video_id" : "vid_108"
+   },
+   {
+      "case" : 137,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_109"
+   },
+   {
+      "case" : 138,
+      "rating" : 1.11,
+      "tier" : "warm",
+      "video_id" : "vid_110"
+   },
+   {
+      "case" : 139,
+      "rating" : 1.62,
+      "tier" : "warm",
+      "video_id" : "vid_111"
+   },
+   {
+      "case" : 140,
+      "rating" : 3.35,
+      "tier" : "warm",
+      "video_id" : "vid_112"
+   },
+   {
+      "case" : 141,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_113"
+   },
+   {
+      "case" : 142,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_114"
+   },
+   {
+      "case" : 143,
+      "rating" : 0.12,
+      "tier" : "cold",
+      "video_id" : "vid_115"
+   },
+   {
+      "case" : 144,
+      "rating" : 0.9,
+      "tier" : "cold",
+      "video_id" : "vid_116"
+   },
+   {
+      "case" : 145,
+      "rating" : 0.12,
+      "tier" : "cold",
+      "video_id" : "vid_117"
+   },
+   {
+      "case" : 146,
+      "rating" : -0.9,
+      "tier" : "cold",
+      "video_id" : "vid_118"
+   },
+   {
+      "case" : 147,
+      "rating" : 0.2,
+      "tier" : "cold",
+      "video_id" : "vid_119"
+   },
+   {
+      "case" : 148,
+      "rating" : 0.71,
+      "tier" : "cold",
+      "video_id" : "vid_120"
+   },
+   {
+      "case" : 149,
+      "rating" : 0.75,
+      "tier" : "cold",
+      "video_id" : "vid_121"
+   },
+   {
+      "case" : 150,
+      "rating" : 8.61,
+      "tier" : "hot",
+      "video_id" : "vid_122"
+   },
+   {
+      "case" : 151,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_123"
+   },
+   {
+      "case" : 152,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_124"
+   },
+   {
+      "case" : 153,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_125"
+   },
+   {
+      "case" : 154,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_126"
+   },
+   {
+      "case" : 155,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_127"
+   },
+   {
+      "case" : 156,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_128"
+   },
+   {
+      "case" : 157,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_129"
+   },
+   {
+      "case" : 158,
+      "rating" : 4.92,
+      "tier" : "warm",
+      "video_id" : "vid_130"
+   },
+   {
+      "case" : 159,
+      "rating" : 1.78,
+      "tier" : "warm",
+      "video_id" : "vid_131"
+   },
+   {
+      "case" : 160,
+      "rating" : 2.14,
+      "tier" : "warm",
+      "video_id" : "vid_132"
+   },
+   {
+      "case" : 161,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_133"
+   },
+   {
+      "case" : 162,
+      "rating" : 0.49,
+      "tier" : "cold",
+      "video_id" : "vid_134"
+   },
+   {
+      "case" : 163,
+      "rating" : 19.79,
+      "tier" : "hot",
+      "video_id" : "vid_135"
+   },
+   {
+      "case" : 164,
+      "rating" : -18.74,
+      "tier" : "cold",
+      "video_id" : "vid_136"
+   },
+   {
+      "case" : 165,
+      "rating" : -18.14,
+      "tier" : "cold",
+      "video_id" : "vid_137"
+   },
+   {
+      "case" : 166,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_138"
+   },
+   {
+      "case" : 167,
+      "rating" : 4.74,
+      "tier" : "warm",
+      "video_id" : "vid_139"
+   },
+   {
+      "case" : 168,
+      "rating" : -0.51,
+      "tier" : "cold",
+      "video_id" : "vid_140"
+   },
+   {
+      "case" : 169,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_141"
+   },
+   {
+      "case" : 170,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "vid_142"
+   },
+   {
+      "case" : 171,
+      "rating" : 0.84,
+      "tier" : "cold",
+      "video_id" : "vid_143"
+   },
+   {
+      "case" : 172,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_144"
+   },
+   {
+      "case" : 173,
+      "rating" : 1.87,
+      "tier" : "warm",
+      "video_id" : "vid_145"
+   },
+   {
+      "case" : 174,
+      "rating" : 23.14,
+      "tier" : "hot",
+      "video_id" : "vid_146"
+   },
+   {
+      "case" : 175,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_147"
+   },
+   {
+      "case" : 176,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_148"
+   },
+   {
+      "case" : 177,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_149"
+   },
+   {
+      "case" : 178,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_150"
+   },
+   {
+      "case" : 179,
+      "rating" : -98.95,
+      "tier" : "cold",
+      "video_id" : "vid_151"
+   },
+   {
+      "case" : 180,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_152"
+   },
+   {
+      "case" : 181,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_153"
+   },
+   {
+      "case" : 182,
+      "rating" : 3.87,
+      "tier" : "warm",
+      "video_id" : "vid_154"
+   },
+   {
+      "case" : 183,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_155"
+   },
+   {
+      "case" : 184,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_156"
+   },
+   {
+      "case" : 185,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_157"
+   },
+   {
+      "case" : 186,
+      "rating" : -17.72,
+      "tier" : "cold",
+      "video_id" : "vid_158"
+   },
+   {
+      "case" : 187,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_159"
+   },
+   {
+      "case" : 188,
+      "rating" : 0.12,
+      "tier" : "cold",
+      "video_id" : "vid_160"
+   },
+   {
+      "case" : 189,
+      "rating" : 18.81,
+      "tier" : "hot",
+      "video_id" : "vid_161"
+   },
+   {
+      "case" : 190,
+      "rating" : -1.23,
+      "tier" : "cold",
+      "video_id" : "vid_162"
+   },
+   {
+      "case" : 191,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_163"
+   },
+   {
+      "case" : 192,
+      "rating" : -162.83,
+      "tier" : "cold",
+      "video_id" : "vid_164"
+   },
+   {
+      "case" : 193,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_165"
+   },
+   {
+      "case" : 194,
+      "rating" : 0.57,
+      "tier" : "cold",
+      "video_id" : "vid_166"
+   },
+   {
+      "case" : 195,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_167"
+   },
+   {
+      "case" : 196,
+      "rating" : 0.04,
+      "tier" : "cold",
+      "video_id" : "vid_168"
+   },
+   {
+      "case" : 197,
+      "rating" : 0.71,
+      "tier" : "cold",
+      "video_id" : "vid_169"
+   },
+   {
+      "case" : 198,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_170"
+   },
+   {
+      "case" : 199,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_171"
+   },
+   {
+      "case" : 200,
+      "rating" : 1.5,
+      "tier" : "warm",
+      "video_id" : "vid_172"
+   },
+   {
+      "case" : 201,
+      "rating" : 2.34,
+      "tier" : "warm",
+      "video_id" : "vid_173"
+   },
+   {
+      "case" : 202,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_174"
+   },
+   {
+      "case" : 203,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_175"
+   },
+   {
+      "case" : 204,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_176"
+   },
+   {
+      "case" : 205,
+      "rating" : -2.82,
+      "tier" : "cold",
+      "video_id" : "vid_177"
+   },
+   {
+      "case" : 206,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_178"
+   },
+   {
+      "case" : 207,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_179"
+   },
+   {
+      "case" : 208,
+      "rating" : 1.11,
+      "tier" : "warm",
+      "video_id" : "vid_180"
+   },
+   {
+      "case" : 209,
+      "rating" : -1599.55,
+      "tier" : "cold",
+      "video_id" : "vid_181"
+   },
+   {
+      "case" : 210,
+      "rating" : 2.5,
+      "tier" : "warm",
+      "video_id" : "vid_182"
+   },
+   {
+      "case" : 211,
+      "rating" : 18.66,
+      "tier" : "hot",
+      "video_id" : "vid_183"
+   },
+   {
+      "case" : 212,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_184"
+   },
+   {
+      "case" : 213,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_185"
+   },
+   {
+      "case" : 214,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_186"
+   },
+   {
+      "case" : 215,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_187"
+   },
+   {
+      "case" : 216,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_188"
+   },
+   {
+      "case" : 217,
+      "rating" : 2.66,
+      "tier" : "warm",
+      "video_id" : "vid_189"
+   },
+   {
+      "case" : 218,
+      "rating" : 7.49,
+      "tier" : "hot",
+      "video_id" : "vid_190"
+   },
+   {
+      "case" : 219,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_191"
+   },
+   {
+      "case" : 220,
+      "rating" : -0.57,
+      "tier" : "cold",
+      "video_id" : "vid_192"
+   },
+   {
+      "case" : 221,
+      "rating" : 0.93,
+      "tier" : "cold",
+      "video_id" : "vid_193"
+   },
+   {
+      "case" : 222,
+      "rating" : -0.9,
+      "tier" : "cold",
+      "video_id" : "vid_194"
+   },
+   {
+      "case" : 223,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_195"
+   },
+   {
+      "case" : 224,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_196"
+   },
+   {
+      "case" : 225,
+      "rating" : 0.19,
+      "tier" : "cold",
+      "video_id" : "vid_197"
+   },
+   {
+      "case" : 226,
+      "rating" : -538.95,
+      "tier" : "cold",
+      "video_id" : "vid_198"
+   },
+   {
+      "case" : 227,
+      "rating" : -9.48,
+      "tier" : "cold",
+      "video_id" : "vid_199"
+   },
+   {
+      "case" : 228,
+      "rating" : 6.22,
+      "tier" : "hot",
+      "video_id" : "vid_200"
+   },
+   {
+      "case" : 229,
+      "rating" : 1,
+      "tier" : "warm",
+      "video_id" : "vid_201"
+   },
+   {
+      "case" : 230,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_202"
+   },
+   {
+      "case" : 231,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_203"
+   },
+   {
+      "case" : 232,
+      "rating" : -0.54,
+      "tier" : "cold",
+      "video_id" : "vid_204"
+   },
+   {
+      "case" : 233,
+      "rating" : 0.07,
+      "tier" : "cold",
+      "video_id" : "vid_205"
+   },
+   {
+      "case" : 234,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_206"
+   },
+   {
+      "case" : 235,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_207"
+   },
+   {
+      "case" : 236,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_208"
+   },
+   {
+      "case" : 237,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_209"
+   },
+   {
+      "case" : 238,
+      "rating" : 5.24,
+      "tier" : "hot",
+      "video_id" : "vid_210"
+   },
+   {
+      "case" : 239,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_211"
+   },
+   {
+      "case" : 240,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_212"
+   },
+   {
+      "case" : 241,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_213"
+   },
+   {
+      "case" : 242,
+      "rating" : 14.5,
+      "tier" : "hot",
+      "video_id" : "vid_214"
+   },
+   {
+      "case" : 243,
+      "rating" : 0.7,
+      "tier" : "cold",
+      "video_id" : "vid_215"
+   },
+   {
+      "case" : 244,
+      "rating" : 1.19,
+      "tier" : "warm",
+      "video_id" : "vid_216"
+   },
+   {
+      "case" : 245,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_217"
+   },
+   {
+      "case" : 246,
+      "rating" : -0.13,
+      "tier" : "cold",
+      "video_id" : "vid_218"
+   },
+   {
+      "case" : 247,
+      "rating" : -1.14,
+      "tier" : "cold",
+      "video_id" : "vid_219"
+   },
+   {
+      "case" : 248,
+      "rating" : 0.19,
+      "tier" : "cold",
+      "video_id" : "vid_220"
+   },
+   {
+      "case" : 249,
+      "rating" : -50.69,
+      "tier" : "cold",
+      "video_id" : "vid_221"
+   },
+   {
+      "case" : 250,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_222"
+   },
+   {
+      "case" : 251,
+      "rating" : 0.46,
+      "tier" : "cold",
+      "video_id" : "vid_223"
+   },
+   {
+      "case" : 252,
+      "rating" : 2.31,
+      "tier" : "warm",
+      "video_id" : "vid_224"
+   },
+   {
+      "case" : 253,
+      "rating" : -71.4,
+      "tier" : "cold",
+      "video_id" : "vid_225"
+   },
+   {
+      "case" : 254,
+      "rating" : 0.24,
+      "tier" : "cold",
+      "video_id" : "vid_226"
+   },
+   {
+      "case" : 255,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_227"
+   },
+   {
+      "case" : 256,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_228"
+   },
+   {
+      "case" : 257,
+      "rating" : 0.42,
+      "tier" : "cold",
+      "video_id" : "vid_229"
+   },
+   {
+      "case" : 258,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_230"
+   },
+   {
+      "case" : 259,
+      "rating" : 0.91,
+      "tier" : "cold",
+      "video_id" : "vid_231"
+   },
+   {
+      "case" : 260,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_232"
+   },
+   {
+      "case" : 261,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_233"
+   },
+   {
+      "case" : 262,
+      "rating" : 7.65,
+      "tier" : "hot",
+      "video_id" : "promo_234"
+   },
+   {
+      "case" : 263,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_235"
+   },
+   {
+      "case" : 264,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_236"
+   },
+   {
+      "case" : 265,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_237"
+   },
+   {
+      "case" : 266,
+      "rating" : 1.1,
+      "tier" : "warm",
+      "video_id" : "vid_238"
+   },
+   {
+      "case" : 267,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_239"
+   },
+   {
+      "case" : 268,
+      "rating" : 2.09,
+      "tier" : "warm",
+      "video_id" : "vid_240"
+   },
+   {
+      "case" : 269,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_241"
+   },
+   {
+      "case" : 270,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_242"
+   },
+   {
+      "case" : 271,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_243"
+   },
+   {
+      "case" : 272,
+      "rating" : 4.89,
+      "tier" : "warm",
+      "video_id" : "vid_244"
+   },
+   {
+      "case" : 273,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_245"
+   },
+   {
+      "case" : 274,
+      "rating" : 1.61,
+      "tier" : "warm",
+      "video_id" : "vid_246"
+   },
+   {
+      "case" : 275,
+      "rating" : -0.1,
+      "tier" : "cold",
+      "video_id" : "vid_247"
+   },
+   {
+      "case" : 276,
+      "rating" : 0.43,
+      "tier" : "cold",
+      "video_id" : "vid_248"
+   },
+   {
+      "case" : 277,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_249"
+   },
+   {
+      "case" : 278,
+      "rating" : -32.54,
+      "tier" : "cold",
+      "video_id" : "vid_250"
+   },
+   {
+      "case" : 279,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_251"
+   },
+   {
+      "case" : 280,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_252"
+   },
+   {
+      "case" : 281,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_253"
+   },
+   {
+      "case" : 282,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_254"
+   },
+   {
+      "case" : 283,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_255"
+   },
+   {
+      "case" : 284,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_256"
+   },
+   {
+      "case" : 285,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_257"
+   },
+   {
+      "case" : 286,
+      "rating" : 3.17,
+      "tier" : "warm",
+      "video_id" : "promo_258"
+   },
+   {
+      "case" : 287,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_259"
+   },
+   {
+      "case" : 288,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_260"
+   },
+   {
+      "case" : 289,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_261"
+   },
+   {
+      "case" : 290,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_262"
+   },
+   {
+      "case" : 291,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_263"
+   },
+   {
+      "case" : 292,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_264"
+   },
+   {
+      "case" : 293,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_265"
+   },
+   {
+      "case" : 294,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_266"
+   },
+   {
+      "case" : 295,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_267"
+   },
+   {
+      "case" : 296,
+      "rating" : 3.8,
+      "tier" : "warm",
+      "video_id" : "vid_268"
+   },
+   {
+      "case" : 297,
+      "rating" : -3.9,
+      "tier" : "cold",
+      "video_id" : "vid_269"
+   },
+   {
+      "case" : 298,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_270"
+   },
+   {
+      "case" : 299,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_271"
+   },
+   {
+      "case" : 300,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_272"
+   },
+   {
+      "case" : 301,
+      "rating" : 0.91,
+      "tier" : "cold",
+      "video_id" : "vid_273"
+   },
+   {
+      "case" : 302,
+      "rating" : 2.86,
+      "tier" : "warm",
+      "video_id" : "vid_274"
+   },
+   {
+      "case" : 303,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_275"
+   },
+   {
+      "case" : 304,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_276"
+   },
+   {
+      "case" : 305,
+      "rating" : 0.58,
+      "tier" : "cold",
+      "video_id" : "vid_277"
+   },
+   {
+      "case" : 306,
+      "rating" : 1.52,
+      "tier" : "warm",
+      "video_id" : "vid_278"
+   },
+   {
+      "case" : 307,
+      "rating" : 0.91,
+      "tier" : "cold",
+      "video_id" : "vid_279"
+   },
+   {
+      "case" : 308,
+      "rating" : 0.04,
+      "tier" : "cold",
+      "video_id" : "vid_280"
+   },
+   {
+      "case" : 309,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_281"
+   },
+   {
+      "case" : 310,
+      "rating" : 13.92,
+      "tier" : "hot",
+      "video_id" : "promo_282"
+   },
+   {
+      "case" : 311,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_283"
+   },
+   {
+      "case" : 312,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_284"
+   },
+   {
+      "case" : 313,
+      "rating" : 0.18,
+      "tier" : "cold",
+      "video_id" : "vid_285"
+   },
+   {
+      "case" : 314,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_286"
+   },
+   {
+      "case" : 315,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_287"
+   },
+   {
+      "case" : 316,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_288"
+   },
+   {
+      "case" : 317,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_289"
+   },
+   {
+      "case" : 318,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_290"
+   },
+   {
+      "case" : 319,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_291"
+   },
+   {
+      "case" : 320,
+      "rating" : 2.12,
+      "tier" : "warm",
+      "video_id" : "vid_292"
+   },
+   {
+      "case" : 321,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_293"
+   },
+   {
+      "case" : 322,
+      "rating" : 38.83,
+      "tier" : "hot",
+      "video_id" : "vid_294"
+   },
+   {
+      "case" : 323,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_295"
+   },
+   {
+      "case" : 324,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_296"
+   },
+   {
+      "case" : 325,
+      "rating" : -0.62,
+      "tier" : "cold",
+      "video_id" : "vid_297"
+   },
+   {
+      "case" : 326,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_298"
+   },
+   {
+      "case" : 327,
+      "rating" : 1.6,
+      "tier" : "warm",
+      "video_id" : "vid_299"
+   },
+   {
+      "case" : 328,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_300"
+   },
+   {
+      "case" : 329,
+      "rating" : 3.44,
+      "tier" : "warm",
+      "video_id" : "promo_301"
+   },
+   {
+      "case" : 330,
+      "rating" : 0.7,
+      "tier" : "cold",
+      "video_id" : "vid_302"
+   },
+   {
+      "case" : 331,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_303"
+   },
+   {
+      "case" : 332,
+      "rating" : 3.11,
+      "tier" : "warm",
+      "video_id" : "vid_304"
+   },
+   {
+      "case" : 333,
+      "rating" : 3.2,
+      "tier" : "warm",
+      "video_id" : "vid_305"
+   },
+   {
+      "case" : 334,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_306"
+   },
+   {
+      "case" : 335,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_307"
+   },
+   {
+      "case" : 336,
+      "rating" : 0.09,
+      "tier" : "cold",
+      "video_id" : "vid_308"
+   },
+   {
+      "case" : 337,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_309"
+   },
+   {
+      "case" : 338,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_310"
+   },
+   {
+      "case" : 339,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_311"
+   },
+   {
+      "case" : 340,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_312"
+   },
+   {
+      "case" : 341,
+      "rating" : -2.71,
+      "tier" : "cold",
+      "video_id" : "vid_313"
+   },
+   {
+      "case" : 342,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_314"
+   },
+   {
+      "case" : 343,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_315"
+   },
+   {
+      "case" : 344,
+      "rating" : -2.27,
+      "tier" : "cold",
+      "video_id" : "vid_316"
+   },
+   {
+      "case" : 345,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_317"
+   },
+   {
+      "case" : 346,
+      "rating" : 2.81,
+      "tier" : "warm",
+      "video_id" : "vid_318"
+   },
+   {
+      "case" : 347,
+      "rating" : 0.9,
+      "tier" : "cold",
+      "video_id" : "vid_319"
+   },
+   {
+      "case" : 348,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_320"
+   },
+   {
+      "case" : 349,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_321"
+   },
+   {
+      "case" : 350,
+      "rating" : -27.8,
+      "tier" : "cold",
+      "video_id" : "vid_322"
+   },
+   {
+      "case" : 351,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_323"
+   },
+   {
+      "case" : 352,
+      "rating" : 0.19,
+      "tier" : "cold",
+      "video_id" : "vid_324"
+   },
+   {
+      "case" : 353,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_325"
+   },
+   {
+      "case" : 354,
+      "rating" : 36.9,
+      "tier" : "hot",
+      "video_id" : "promo_326"
+   },
+   {
+      "case" : 355,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_327"
+   },
+   {
+      "case" : 356,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_328"
+   },
+   {
+      "case" : 357,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_329"
+   },
+   {
+      "case" : 358,
+      "rating" : 11.79,
+      "tier" : "hot",
+      "video_id" : "vid_330"
+   },
+   {
+      "case" : 359,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_331"
+   },
+   {
+      "case" : 360,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_332"
+   },
+   {
+      "case" : 361,
+      "rating" : 0.04,
+      "tier" : "cold",
+      "video_id" : "vid_333"
+   },
+   {
+      "case" : 362,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_334"
+   },
+   {
+      "case" : 363,
+      "rating" : 0.16,
+      "tier" : "cold",
+      "video_id" : "vid_335"
+   },
+   {
+      "case" : 364,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_336"
+   },
+   {
+      "case" : 365,
+      "rating" : 0.64,
+      "tier" : "cold",
+      "video_id" : "vid_337"
+   },
+   {
+      "case" : 366,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_338"
+   },
+   {
+      "case" : 367,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_339"
+   },
+   {
+      "case" : 368,
+      "rating" : 0.39,
+      "tier" : "cold",
+      "video_id" : "vid_340"
+   },
+   {
+      "case" : 369,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_341"
+   },
+   {
+      "case" : 370,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_342"
+   },
+   {
+      "case" : 371,
+      "rating" : 3.16,
+      "tier" : "warm",
+      "video_id" : "promo_343"
+   },
+   {
+      "case" : 372,
+      "rating" : 0.63,
+      "tier" : "cold",
+      "video_id" : "vid_344"
+   },
+   {
+      "case" : 373,
+      "rating" : 0.62,
+      "tier" : "cold",
+      "video_id" : "vid_345"
+   },
+   {
+      "case" : 374,
+      "rating" : 0.06,
+      "tier" : "cold",
+      "video_id" : "vid_346"
+   },
+   {
+      "case" : 375,
+      "rating" : -8.64,
+      "tier" : "cold",
+      "video_id" : "vid_347"
+   },
+   {
+      "case" : 376,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_348"
+   },
+   {
+      "case" : 377,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_349"
+   },
+   {
+      "case" : 378,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_350"
+   },
+   {
+      "case" : 379,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_351"
+   },
+   {
+      "case" : 380,
+      "rating" : -5.8,
+      "tier" : "cold",
+      "video_id" : "vid_352"
+   },
+   {
+      "case" : 381,
+      "rating" : 2.37,
+      "tier" : "warm",
+      "video_id" : "vid_353"
+   },
+   {
+      "case" : 382,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_354"
+   },
+   {
+      "case" : 383,
+      "rating" : 0.12,
+      "tier" : "cold",
+      "video_id" : "vid_355"
+   },
+   {
+      "case" : 384,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_356"
+   },
+   {
+      "case" : 385,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_357"
+   },
+   {
+      "case" : 386,
+      "rating" : 1.33,
+      "tier" : "warm",
+      "video_id" : "vid_358"
+   },
+   {
+      "case" : 387,
+      "rating" : -392.36,
+      "tier" : "cold",
+      "video_id" : "vid_359"
+   },
+   {
+      "case" : 388,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_360"
+   },
+   {
+      "case" : 389,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_361"
+   },
+   {
+      "case" : 390,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_362"
+   },
+   {
+      "case" : 391,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_363"
+   },
+   {
+      "case" : 392,
+      "rating" : 1.29,
+      "tier" : "warm",
+      "video_id" : "vid_364"
+   },
+   {
+      "case" : 393,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_365"
+   },
+   {
+      "case" : 394,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_366"
+   },
+   {
+      "case" : 395,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_367"
+   },
+   {
+      "case" : 396,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_368"
+   },
+   {
+      "case" : 397,
+      "rating" : 4.42,
+      "tier" : "warm",
+      "video_id" : "vid_369"
+   },
+   {
+      "case" : 398,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_370"
+   },
+   {
+      "case" : 399,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_371"
+   },
+   {
+      "case" : 400,
+      "rating" : 4.77,
+      "tier" : "warm",
+      "video_id" : "vid_372"
+   },
+   {
+      "case" : 401,
+      "rating" : -59.39,
+      "tier" : "cold",
+      "video_id" : "vid_373"
+   },
+   {
+      "case" : 402,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_374"
+   },
+   {
+      "case" : 403,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_375"
+   },
+   {
+      "case" : 404,
+      "rating" : 0.14,
+      "tier" : "cold",
+      "video_id" : "vid_376"
+   },
+   {
+      "case" : 405,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_377"
+   },
+   {
+      "case" : 406,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_378"
+   },
+   {
+      "case" : 407,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_379"
+   },
+   {
+      "case" : 408,
+      "rating" : 5.62,
+      "tier" : "hot",
+      "video_id" : "vid_380"
+   },
+   {
+      "case" : 409,
+      "rating" : 8.53,
+      "tier" : "hot",
+      "video_id" : "vid_381"
+   },
+   {
+      "case" : 410,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_382"
+   },
+   {
+      "case" : 411,
+      "rating" : 2.82,
+      "tier" : "warm",
+      "video_id" : "vid_383"
+   },
+   {
+      "case" : 412,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_384"
+   },
+   {
+      "case" : 413,
+      "rating" : 16.14,
+      "tier" : "hot",
+      "video_id" : "vid_385"
+   },
+   {
+      "case" : 414,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_386"
+   },
+   {
+      "case" : 415,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_387"
+   },
+   {
+      "case" : 416,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_388"
+   },
+   {
+      "case" : 417,
+      "rating" : -0.7,
+      "tier" : "cold",
+      "video_id" : "vid_389"
+   },
+   {
+      "case" : 418,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_390"
+   },
+   {
+      "case" : 419,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_391"
+   },
+   {
+      "case" : 420,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_392"
+   },
+   {
+      "case" : 421,
+      "rating" : 0.31,
+      "tier" : "cold",
+      "video_id" : "vid_393"
+   },
+   {
+      "case" : 422,
+      "rating" : 0.55,
+      "tier" : "cold",
+      "video_id" : "vid_394"
+   },
+   {
+      "case" : 423,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_395"
+   },
+   {
+      "case" : 424,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_396"
+   },
+   {
+      "case" : 425,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_397"
+   },
+   {
+      "case" : 426,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_398"
+   },
+   {
+      "case" : 427,
+      "rating" : -5.58,
+      "tier" : "cold",
+      "video_id" : "vid_399"
+   },
+   {
+      "case" : 428,
+      "rating" : 0.11,
+      "tier" : "cold",
+      "video_id" : "vid_400"
+   },
+   {
+      "case" : 429,
+      "rating" : 3.9,
+      "tier" : "warm",
+      "video_id" : "vid_401"
+   },
+   {
+      "case" : 430,
+      "rating" : -0.36,
+      "tier" : "cold",
+      "video_id" : "vid_402"
+   },
+   {
+      "case" : 431,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_403"
+   },
+   {
+      "case" : 432,
+      "rating" : 0.28,
+      "tier" : "cold",
+      "video_id" : "vid_404"
+   },
+   {
+      "case" : 433,
+      "rating" : 12.49,
+      "tier" : "hot",
+      "video_id" : "vid_405"
+   },
+   {
+      "case" : 434,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_406"
+   },
+   {
+      "case" : 435,
+      "rating" : 46.62,
+      "tier" : "hot",
+      "video_id" : "promo_407"
+   },
+   {
+      "case" : 436,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_408"
+   },
+   {
+      "case" : 437,
+      "rating" : 8.36,
+      "tier" : "hot",
+      "video_id" : "vid_409"
+   },
+   {
+      "case" : 438,
+      "rating" : 0.43,
+      "tier" : "cold",
+      "video_id" : "vid_410"
+   },
+   {
+      "case" : 439,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_411"
+   },
+   {
+      "case" : 440,
+      "rating" : 0.09,
+      "tier" : "cold",
+      "video_id" : "vid_412"
+   },
+   {
+      "case" : 441,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_413"
+   },
+   {
+      "case" : 442,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_414"
+   },
+   {
+      "case" : 443,
+      "rating" : 13.03,
+      "tier" : "hot",
+      "video_id" : "vid_415"
+   },
+   {
+      "case" : 444,
+      "rating" : 0.49,
+      "tier" : "cold",
+      "video_id" : "vid_416"
+   },
+   {
+      "case" : 445,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_417"
+   },
+   {
+      "case" : 446,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_418"
+   },
+   {
+      "case" : 447,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_419"
+   },
+   {
+      "case" : 448,
+      "rating" : 0.87,
+      "tier" : "cold",
+      "video_id" : "vid_420"
+   },
+   {
+      "case" : 449,
+      "rating" : 1.84,
+      "tier" : "warm",
+      "video_id" : "vid_421"
+   },
+   {
+      "case" : 450,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_422"
+   },
+   {
+      "case" : 451,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_423"
+   },
+   {
+      "case" : 452,
+      "rating" : -0.13,
+      "tier" : "cold",
+      "video_id" : "vid_424"
+   },
+   {
+      "case" : 453,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_425"
+   },
+   {
+      "case" : 454,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_426"
+   },
+   {
+      "case" : 455,
+      "rating" : 3.66,
+      "tier" : "warm",
+      "video_id" : "vid_427"
+   },
+   {
+      "case" : 456,
+      "rating" : 0.1,
+      "tier" : "cold",
+      "video_id" : "vid_428"
+   },
+   {
+      "case" : 457,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_429"
+   },
+   {
+      "case" : 458,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_430"
+   },
+   {
+      "case" : 459,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_431"
+   },
+   {
+      "case" : 460,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_432"
+   },
+   {
+      "case" : 461,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_433"
+   },
+   {
+      "case" : 462,
+      "rating" : 0.08,
+      "tier" : "cold",
+      "video_id" : "vid_434"
+   },
+   {
+      "case" : 463,
+      "rating" : 0.98,
+      "tier" : "cold",
+      "video_id" : "vid_435"
+   },
+   {
+      "case" : 464,
+      "rating" : 0.93,
+      "tier" : "cold",
+      "video_id" : "vid_436"
+   },
+   {
+      "case" : 465,
+      "rating" : 0.13,
+      "tier" : "cold",
+      "video_id" : "vid_437"
+   },
+   {
+      "case" : 466,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_438"
+   },
+   {
+      "case" : 467,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_439"
+   },
+   {
+      "case" : 468,
+      "rating" : 0.11,
+      "tier" : "cold",
+      "video_id" : "vid_440"
+   },
+   {
+      "case" : 469,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_441"
+   },
+   {
+      "case" : 470,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_442"
+   },
+   {
+      "case" : 471,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_443"
+   },
+   {
+      "case" : 472,
+      "rating" : 15.13,
+      "tier" : "hot",
+      "video_id" : "vid_444"
+   },
+   {
+      "case" : 473,
+      "rating" : 11.28,
+      "tier" : "hot",
+      "video_id" : "vid_445"
+   },
+   {
+      "case" : 474,
+      "rating" : -6.23,
+      "tier" : "cold",
+      "video_id" : "vid_446"
+   },
+   {
+      "case" : 475,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_447"
+   },
+   {
+      "case" : 476,
+      "rating" : 2.21,
+      "tier" : "warm",
+      "video_id" : "vid_448"
+   },
+   {
+      "case" : 477,
+      "rating" : 3.79,
+      "tier" : "warm",
+      "video_id" : "vid_449"
+   },
+   {
+      "case" : 478,
+      "rating" : 0.17,
+      "tier" : "cold",
+      "video_id" : "vid_450"
+   },
+   {
+      "case" : 479,
+      "rating" : 0.18,
+      "tier" : "cold",
+      "video_id" : "vid_451"
+   },
+   {
+      "case" : 480,
+      "rating" : 0.08,
+      "tier" : "cold",
+      "video_id" : "vid_452"
+   },
+   {
+      "case" : 481,
+      "rating" : 0.88,
+      "tier" : "cold",
+      "video_id" : "vid_453"
+   },
+   {
+      "case" : 482,
+      "rating" : -0.82,
+      "tier" : "cold",
+      "video_id" : "vid_454"
+   },
+   {
+      "case" : 483,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_455"
+   },
+   {
+      "case" : 484,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_456"
+   },
+   {
+      "case" : 485,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_457"
+   },
+   {
+      "case" : 486,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_458"
+   },
+   {
+      "case" : 487,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_459"
+   },
+   {
+      "case" : 488,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_460"
+   },
+   {
+      "case" : 489,
+      "rating" : 0.26,
+      "tier" : "cold",
+      "video_id" : "vid_461"
+   },
+   {
+      "case" : 490,
+      "rating" : -0.2,
+      "tier" : "cold",
+      "video_id" : "vid_462"
+   },
+   {
+      "case" : 491,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_463"
+   },
+   {
+      "case" : 492,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_464"
+   },
+   {
+      "case" : 493,
+      "rating" : 1.34,
+      "tier" : "warm",
+      "video_id" : "vid_465"
+   },
+   {
+      "case" : 494,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_466"
+   },
+   {
+      "case" : 495,
+      "rating" : 7.12,
+      "tier" : "hot",
+      "video_id" : "vid_467"
+   },
+   {
+      "case" : 496,
+      "rating" : 0.06,
+      "tier" : "cold",
+      "video_id" : "vid_468"
+   },
+   {
+      "case" : 497,
+      "rating" : 0.15,
+      "tier" : "cold",
+      "video_id" : "vid_469"
+   },
+   {
+      "case" : 498,
+      "rating" : 1.33,
+      "tier" : "warm",
+      "video_id" : "vid_470"
+   },
+   {
+      "case" : 499,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_471"
+   },
+   {
+      "case" : 500,
+      "rating" : 0.18,
+      "tier" : "cold",
+      "video_id" : "vid_472"
+   },
+   {
+      "case" : 501,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_473"
+   },
+   {
+      "case" : 502,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_474"
+   },
+   {
+      "case" : 503,
+      "rating" : 1.21,
+      "tier" : "warm",
+      "video_id" : "vid_475"
+   },
+   {
+      "case" : 504,
+      "rating" : 0.23,
+      "tier" : "cold",
+      "video_id" : "vid_476"
+   },
+   {
+      "case" : 505,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_477"
+   },
+   {
+      "case" : 506,
+      "rating" : 0.83,
+      "tier" : "cold",
+      "video_id" : "vid_478"
+   },
+   {
+      "case" : 507,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_479"
+   },
+   {
+      "case" : 508,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_480"
+   },
+   {
+      "case" : 509,
+      "rating" : 2.54,
+      "tier" : "warm",
+      "video_id" : "vid_481"
+   },
+   {
+      "case" : 510,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_482"
+   },
+   {
+      "case" : 511,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_483"
+   },
+   {
+      "case" : 512,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_484"
+   },
+   {
+      "case" : 513,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_485"
+   },
+   {
+      "case" : 514,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_486"
+   },
+   {
+      "case" : 515,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_487"
+   },
+   {
+      "case" : 516,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_488"
+   },
+   {
+      "case" : 517,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_489"
+   },
+   {
+      "case" : 518,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_490"
+   },
+   {
+      "case" : 519,
+      "rating" : 0.62,
+      "tier" : "cold",
+      "video_id" : "vid_491"
+   },
+   {
+      "case" : 520,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_492"
+   },
+   {
+      "case" : 521,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_493"
+   },
+   {
+      "case" : 522,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_494"
+   },
+   {
+      "case" : 523,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_495"
+   },
+   {
+      "case" : 524,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_496"
+   },
+   {
+      "case" : 525,
+      "rating" : 0.89,
+      "tier" : "cold",
+      "video_id" : "vid_497"
+   },
+   {
+      "case" : 526,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_498"
+   },
+   {
+      "case" : 527,
+      "rating" : -4.59,
+      "tier" : "cold",
+      "video_id" : "vid_499"
+   },
+   {
+      "case" : 528,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_500"
+   },
+   {
+      "case" : 529,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_501"
+   },
+   {
+      "case" : 530,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_502"
+   },
+   {
+      "case" : 531,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_503"
+   },
+   {
+      "case" : 532,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_504"
+   },
+   {
+      "case" : 533,
+      "rating" : 2.03,
+      "tier" : "warm",
+      "video_id" : "vid_505"
+   },
+   {
+      "case" : 534,
+      "rating" : 1.25,
+      "tier" : "warm",
+      "video_id" : "vid_506"
+   },
+   {
+      "case" : 535,
+      "rating" : -0.22,
+      "tier" : "cold",
+      "video_id" : "vid_507"
+   },
+   {
+      "case" : 536,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_508"
+   },
+   {
+      "case" : 537,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_509"
+   },
+   {
+      "case" : 538,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_510"
+   },
+   {
+      "case" : 539,
+      "rating" : 2.89,
+      "tier" : "warm",
+      "video_id" : "vid_511"
+   },
+   {
+      "case" : 540,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_512"
+   },
+   {
+      "case" : 541,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_513"
+   },
+   {
+      "case" : 542,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_514"
+   },
+   {
+      "case" : 543,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_515"
+   },
+   {
+      "case" : 544,
+      "rating" : -0.65,
+      "tier" : "cold",
+      "video_id" : "vid_516"
+   },
+   {
+      "case" : 545,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_517"
+   },
+   {
+      "case" : 546,
+      "rating" : 0.11,
+      "tier" : "cold",
+      "video_id" : "vid_518"
+   },
+   {
+      "case" : 547,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_519"
+   },
+   {
+      "case" : 548,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_520"
+   },
+   {
+      "case" : 549,
+      "rating" : 3.13,
+      "tier" : "warm",
+      "video_id" : "vid_521"
+   },
+   {
+      "case" : 550,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_522"
+   },
+   {
+      "case" : 551,
+      "rating" : -0.03,
+      "tier" : "cold",
+      "video_id" : "vid_523"
+   },
+   {
+      "case" : 552,
+      "rating" : 3.03,
+      "tier" : "warm",
+      "video_id" : "promo_524"
+   },
+   {
+      "case" : 553,
+      "rating" : 0.04,
+      "tier" : "cold",
+      "video_id" : "vid_525"
+   },
+   {
+      "case" : 554,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_526"
+   },
+   {
+      "case" : 555,
+      "rating" : 0.1,
+      "tier" : "cold",
+      "video_id" : "vid_527"
+   },
+   {
+      "case" : 556,
+      "rating" : -2.56,
+      "tier" : "cold",
+      "video_id" : "vid_528"
+   },
+   {
+      "case" : 557,
+      "rating" : -10.18,
+      "tier" : "cold",
+      "video_id" : "vid_529"
+   },
+   {
+      "case" : 558,
+      "rating" : 26.97,
+      "tier" : "hot",
+      "video_id" : "vid_530"
+   },
+   {
+      "case" : 559,
+      "rating" : -110.78,
+      "tier" : "cold",
+      "video_id" : "vid_531"
+   },
+   {
+      "case" : 560,
+      "rating" : 0.58,
+      "tier" : "cold",
+      "video_id" : "vid_532"
+   },
+   {
+      "case" : 561,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_533"
+   },
+   {
+      "case" : 562,
+      "rating" : 0.43,
+      "tier" : "cold",
+      "video_id" : "vid_534"
+   },
+   {
+      "case" : 563,
+      "rating" : -4.18,
+      "tier" : "cold",
+      "video_id" : "vid_535"
+   },
+   {
+      "case" : 564,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_536"
+   },
+   {
+      "case" : 565,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_537"
+   },
+   {
+      "case" : 566,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_538"
+   },
+   {
+      "case" : 567,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_539"
+   },
+   {
+      "case" : 568,
+      "rating" : 4,
+      "tier" : "warm",
+      "video_id" : "vid_540"
+   },
+   {
+      "case" : 569,
+      "rating" : 48.32,
+      "tier" : "hot",
+      "video_id" : "vid_541"
+   },
+   {
+      "case" : 570,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_542"
+   },
+   {
+      "case" : 571,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_543"
+   },
+   {
+      "case" : 572,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_544"
+   },
+   {
+      "case" : 573,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_545"
+   },
+   {
+      "case" : 574,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_546"
+   },
+   {
+      "case" : 575,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_547"
+   },
+   {
+      "case" : 576,
+      "rating" : 0.06,
+      "tier" : "cold",
+      "video_id" : "vid_548"
+   },
+   {
+      "case" : 577,
+      "rating" : 3.94,
+      "tier" : "warm",
+      "video_id" : "vid_549"
+   },
+   {
+      "case" : 578,
+      "rating" : 24.93,
+      "tier" : "hot",
+      "video_id" : "vid_550"
+   },
+   {
+      "case" : 579,
+      "rating" : 0.57,
+      "tier" : "cold",
+      "video_id" : "vid_551"
+   },
+   {
+      "case" : 580,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_552"
+   },
+   {
+      "case" : 581,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_553"
+   },
+   {
+      "case" : 582,
+      "rating" : -0.77,
+      "tier" : "cold",
+      "video_id" : "vid_554"
+   },
+   {
+      "case" : 583,
+      "rating" : 5.6,
+      "tier" : "hot",
+      "video_id" : "vid_555"
+   },
+   {
+      "case" : 584,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_556"
+   },
+   {
+      "case" : 585,
+      "rating" : 56.61,
+      "tier" : "hot",
+      "video_id" : "promo_557"
+   },
+   {
+      "case" : 586,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_558"
+   },
+   {
+      "case" : 587,
+      "rating" : 28.66,
+      "tier" : "hot",
+      "video_id" : "vid_559"
+   },
+   {
+      "case" : 588,
+      "rating" : -1.13,
+      "tier" : "cold",
+      "video_id" : "vid_560"
+   },
+   {
+      "case" : 589,
+      "rating" : 3.2,
+      "tier" : "warm",
+      "video_id" : "promo_561"
+   },
+   {
+      "case" : 590,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_562"
+   },
+   {
+      "case" : 591,
+      "rating" : -3.15,
+      "tier" : "cold",
+      "video_id" : "vid_563"
+   },
+   {
+      "case" : 592,
+      "rating" : 0.18,
+      "tier" : "cold",
+      "video_id" : "vid_564"
+   },
+   {
+      "case" : 593,
+      "rating" : -1.64,
+      "tier" : "cold",
+      "video_id" : "vid_565"
+   },
+   {
+      "case" : 594,
+      "rating" : -0.7,
+      "tier" : "cold",
+      "video_id" : "vid_566"
+   },
+   {
+      "case" : 595,
+      "rating" : -0.84,
+      "tier" : "cold",
+      "video_id" : "vid_567"
+   },
+   {
+      "case" : 596,
+      "rating" : 6.38,
+      "tier" : "hot",
+      "video_id" : "promo_568"
+   },
+   {
+      "case" : 597,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_569"
+   },
+   {
+      "case" : 598,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_570"
+   },
+   {
+      "case" : 599,
+      "rating" : 6.05,
+      "tier" : "hot",
+      "video_id" : "promo_571"
+   },
+   {
+      "case" : 600,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_572"
+   },
+   {
+      "case" : 601,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_573"
+   },
+   {
+      "case" : 602,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_574"
+   },
+   {
+      "case" : 603,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_575"
+   },
+   {
+      "case" : 604,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_576"
+   },
+   {
+      "case" : 605,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_577"
+   },
+   {
+      "case" : 606,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_578"
+   },
+   {
+      "case" : 607,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_579"
+   },
+   {
+      "case" : 608,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_580"
+   },
+   {
+      "case" : 609,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_581"
+   },
+   {
+      "case" : 610,
+      "rating" : 56.61,
+      "tier" : "hot",
+      "video_id" : "vid_582"
+   },
+   {
+      "case" : 611,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_583"
+   },
+   {
+      "case" : 612,
+      "rating" : 1.09,
+      "tier" : "warm",
+      "video_id" : "vid_584"
+   },
+   {
+      "case" : 613,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_585"
+   },
+   {
+      "case" : 614,
+      "rating" : -6.79,
+      "tier" : "cold",
+      "video_id" : "vid_586"
+   },
+   {
+      "case" : 615,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_587"
+   },
+   {
+      "case" : 616,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_588"
+   },
+   {
+      "case" : 617,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_589"
+   },
+   {
+      "case" : 618,
+      "rating" : 21.62,
+      "tier" : "hot",
+      "video_id" : "vid_590"
+   },
+   {
+      "case" : 619,
+      "rating" : -0.67,
+      "tier" : "cold",
+      "video_id" : "vid_591"
+   },
+   {
+      "case" : 620,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_592"
+   },
+   {
+      "case" : 621,
+      "rating" : 3.24,
+      "tier" : "warm",
+      "video_id" : "promo_593"
+   },
+   {
+      "case" : 622,
+      "rating" : -348.76,
+      "tier" : "cold",
+      "video_id" : "vid_594"
+   },
+   {
+      "case" : 623,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_595"
+   },
+   {
+      "case" : 624,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_596"
+   },
+   {
+      "case" : 625,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_597"
+   },
+   {
+      "case" : 626,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_598"
+   },
+   {
+      "case" : 627,
+      "rating" : -4.12,
+      "tier" : "cold",
+      "video_id" : "vid_599"
+   },
+   {
+      "case" : 628,
+      "rating" : 0.26,
+      "tier" : "cold",
+      "video_id" : "vid_600"
+   },
+   {
+      "case" : 629,
+      "rating" : -3.37,
+      "tier" : "cold",
+      "video_id" : "vid_601"
+   },
+   {
+      "case" : 630,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_602"
+   },
+   {
+      "case" : 631,
+      "rating" : 0.44,
+      "tier" : "cold",
+      "video_id" : "vid_603"
+   },
+   {
+      "case" : 632,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_604"
+   },
+   {
+      "case" : 633,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_605"
+   },
+   {
+      "case" : 634,
+      "rating" : 0.16,
+      "tier" : "cold",
+      "video_id" : "vid_606"
+   },
+   {
+      "case" : 635,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_607"
+   },
+   {
+      "case" : 636,
+      "rating" : 22.73,
+      "tier" : "hot",
+      "video_id" : "promo_608"
+   },
+   {
+      "case" : 637,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_609"
+   },
+   {
+      "case" : 638,
+      "rating" : -1.54,
+      "tier" : "cold",
+      "video_id" : "vid_610"
+   },
+   {
+      "case" : 639,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_611"
+   },
+   {
+      "case" : 640,
+      "rating" : 0.4,
+      "tier" : "cold",
+      "video_id" : "vid_612"
+   },
+   {
+      "case" : 641,
+      "rating" : 12.41,
+      "tier" : "hot",
+      "video_id" : "vid_613"
+   },
+   {
+      "case" : 642,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_614"
+   },
+   {
+      "case" : 643,
+      "rating" : -3.91,
+      "tier" : "cold",
+      "video_id" : "vid_615"
+   },
+   {
+      "case" : 644,
+      "rating" : 18.63,
+      "tier" : "hot",
+      "video_id" : "vid_616"
+   },
+   {
+      "case" : 645,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_617"
+   },
+   {
+      "case" : 646,
+      "rating" : 0.65,
+      "tier" : "cold",
+      "video_id" : "vid_618"
+   },
+   {
+      "case" : 647,
+      "rating" : 0.18,
+      "tier" : "cold",
+      "video_id" : "vid_619"
+   },
+   {
+      "case" : 648,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_620"
+   },
+   {
+      "case" : 649,
+      "rating" : 0.07,
+      "tier" : "cold",
+      "video_id" : "vid_621"
+   },
+   {
+      "case" : 650,
+      "rating" : 0.34,
+      "tier" : "cold",
+      "video_id" : "vid_622"
+   },
+   {
+      "case" : 651,
+      "rating" : 12.36,
+      "tier" : "hot",
+      "video_id" : "vid_623"
+   },
+   {
+      "case" : 652,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_624"
+   },
+   {
+      "case" : 653,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_625"
+   },
+   {
+      "case" : 654,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_626"
+   },
+   {
+      "case" : 655,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_627"
+   },
+   {
+      "case" : 656,
+      "rating" : 1.89,
+      "tier" : "warm",
+      "video_id" : "vid_628"
+   },
+   {
+      "case" : 657,
+      "rating" : -0.36,
+      "tier" : "cold",
+      "video_id" : "vid_629"
+   },
+   {
+      "case" : 658,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_630"
+   },
+   {
+      "case" : 659,
+      "rating" : -18.1,
+      "tier" : "cold",
+      "video_id" : "vid_631"
+   },
+   {
+      "case" : 660,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_632"
+   },
+   {
+      "case" : 661,
+      "rating" : -47.22,
+      "tier" : "cold",
+      "video_id" : "vid_633"
+   },
+   {
+      "case" : 662,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_634"
+   },
+   {
+      "case" : 663,
+      "rating" : 30.63,
+      "tier" : "hot",
+      "video_id" : "vid_635"
+   },
+   {
+      "case" : 664,
+      "rating" : -272.62,
+      "tier" : "cold",
+      "video_id" : "vid_636"
+   },
+   {
+      "case" : 665,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_637"
+   },
+   {
+      "case" : 666,
+      "rating" : -13.66,
+      "tier" : "cold",
+      "video_id" : "vid_638"
+   },
+   {
+      "case" : 667,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_639"
+   },
+   {
+      "case" : 668,
+      "rating" : 0.04,
+      "tier" : "cold",
+      "video_id" : "vid_640"
+   },
+   {
+      "case" : 669,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_641"
+   },
+   {
+      "case" : 670,
+      "rating" : 1.63,
+      "tier" : "warm",
+      "video_id" : "vid_642"
+   },
+   {
+      "case" : 671,
+      "rating" : -0.15,
+      "tier" : "cold",
+      "video_id" : "vid_643"
+   },
+   {
+      "case" : 672,
+      "rating" : 2.08,
+      "tier" : "warm",
+      "video_id" : "vid_644"
+   },
+   {
+      "case" : 673,
+      "rating" : 0.6,
+      "tier" : "cold",
+      "video_id" : "vid_645"
+   },
+   {
+      "case" : 674,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_646"
+   },
+   {
+      "case" : 675,
+      "rating" : 27.16,
+      "tier" : "hot",
+      "video_id" : "vid_647"
+   },
+   {
+      "case" : 676,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_648"
+   },
+   {
+      "case" : 677,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_649"
+   },
+   {
+      "case" : 678,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_650"
+   },
+   {
+      "case" : 679,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_651"
+   },
+   {
+      "case" : 680,
+      "rating" : 0.06,
+      "tier" : "cold",
+      "video_id" : "vid_652"
+   },
+   {
+      "case" : 681,
+      "rating" : -0.99,
+      "tier" : "cold",
+      "video_id" : "vid_653"
+   },
+   {
+      "case" : 682,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_654"
+   },
+   {
+      "case" : 683,
+      "rating" : 0.19,
+      "tier" : "cold",
+      "video_id" : "vid_655"
+   },
+   {
+      "case" : 684,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_656"
+   },
+   {
+      "case" : 685,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_657"
+   },
+   {
+      "case" : 686,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_658"
+   },
+   {
+      "case" : 687,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_659"
+   },
+   {
+      "case" : 688,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_660"
+   },
+   {
+      "case" : 689,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_661"
+   },
+   {
+      "case" : 690,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_662"
+   },
+   {
+      "case" : 691,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_663"
+   },
+   {
+      "case" : 692,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_664"
+   },
+   {
+      "case" : 693,
+      "rating" : 7.47,
+      "tier" : "hot",
+      "video_id" : "vid_665"
+   },
+   {
+      "case" : 694,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_666"
+   },
+   {
+      "case" : 695,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_667"
+   },
+   {
+      "case" : 696,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_668"
+   },
+   {
+      "case" : 697,
+      "rating" : 45.38,
+      "tier" : "hot",
+      "video_id" : "vid_669"
+   },
+   {
+      "case" : 698,
+      "rating" : 19.05,
+      "tier" : "hot",
+      "video_id" : "promo_670"
+   },
+   {
+      "case" : 699,
+      "rating" : 0.83,
+      "tier" : "cold",
+      "video_id" : "vid_671"
+   },
+   {
+      "case" : 700,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_672"
+   },
+   {
+      "case" : 701,
+      "rating" : 1.51,
+      "tier" : "warm",
+      "video_id" : "vid_673"
+   },
+   {
+      "case" : 702,
+      "rating" : -0.05,
+      "tier" : "cold",
+      "video_id" : "vid_674"
+   },
+   {
+      "case" : 703,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_675"
+   },
+   {
+      "case" : 704,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_676"
+   },
+   {
+      "case" : 705,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_677"
+   },
+   {
+      "case" : 706,
+      "rating" : 84.6,
+      "tier" : "hot",
+      "video_id" : "vid_678"
+   },
+   {
+      "case" : 707,
+      "rating" : 0.12,
+      "tier" : "cold",
+      "video_id" : "vid_679"
+   },
+   {
+      "case" : 708,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_680"
+   },
+   {
+      "case" : 709,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_681"
+   },
+   {
+      "case" : 710,
+      "rating" : 0.55,
+      "tier" : "cold",
+      "video_id" : "vid_682"
+   },
+   {
+      "case" : 711,
+      "rating" : -0.87,
+      "tier" : "cold",
+      "video_id" : "vid_683"
+   },
+   {
+      "case" : 712,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_684"
+   },
+   {
+      "case" : 713,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_685"
+   },
+   {
+      "case" : 714,
+      "rating" : 0.92,
+      "tier" : "cold",
+      "video_id" : "vid_686"
+   },
+   {
+      "case" : 715,
+      "rating" : 0.08,
+      "tier" : "cold",
+      "video_id" : "vid_687"
+   },
+   {
+      "case" : 716,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_688"
+   },
+   {
+      "case" : 717,
+      "rating" : 3.85,
+      "tier" : "warm",
+      "video_id" : "promo_689"
+   },
+   {
+      "case" : 718,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_690"
+   },
+   {
+      "case" : 719,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_691"
+   },
+   {
+      "case" : 720,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_692"
+   },
+   {
+      "case" : 721,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_693"
+   },
+   {
+      "case" : 722,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_694"
+   },
+   {
+      "case" : 723,
+      "rating" : 15.98,
+      "tier" : "hot",
+      "video_id" : "promo_695"
+   },
+   {
+      "case" : 724,
+      "rating" : -21.22,
+      "tier" : "cold",
+      "video_id" : "vid_696"
+   },
+   {
+      "case" : 725,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_697"
+   },
+   {
+      "case" : 726,
+      "rating" : 1.23,
+      "tier" : "warm",
+      "video_id" : "vid_698"
+   },
+   {
+      "case" : 727,
+      "rating" : 10.62,
+      "tier" : "hot",
+      "video_id" : "vid_699"
+   },
+   {
+      "case" : 728,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_700"
+   },
+   {
+      "case" : 729,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_701"
+   },
+   {
+      "case" : 730,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_702"
+   },
+   {
+      "case" : 731,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_703"
+   },
+   {
+      "case" : 732,
+      "rating" : -0.12,
+      "tier" : "cold",
+      "video_id" : "vid_704"
+   },
+   {
+      "case" : 733,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_705"
+   },
+   {
+      "case" : 734,
+      "rating" : -1.76,
+      "tier" : "cold",
+      "video_id" : "vid_706"
+   },
+   {
+      "case" : 735,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_707"
+   },
+   {
+      "case" : 736,
+      "rating" : -2.54,
+      "tier" : "cold",
+      "video_id" : "vid_708"
+   },
+   {
+      "case" : 737,
+      "rating" : 1.39,
+      "tier" : "warm",
+      "video_id" : "vid_709"
+   },
+   {
+      "case" : 738,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_710"
+   },
+   {
+      "case" : 739,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_711"
+   },
+   {
+      "case" : 740,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_712"
+   },
+   {
+      "case" : 741,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_713"
+   },
+   {
+      "case" : 742,
+      "rating" : 0.47,
+      "tier" : "cold",
+      "video_id" : "vid_714"
+   },
+   {
+      "case" : 743,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_715"
+   },
+   {
+      "case" : 744,
+      "rating" : 0.07,
+      "tier" : "cold",
+      "video_id" : "vid_716"
+   },
+   {
+      "case" : 745,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_717"
+   },
+   {
+      "case" : 746,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_718"
+   },
+   {
+      "case" : 747,
+      "rating" : 0.41,
+      "tier" : "cold",
+      "video_id" : "vid_719"
+   },
+   {
+      "case" : 748,
+      "rating" : -1.57,
+      "tier" : "cold",
+      "video_id" : "vid_720"
+   },
+   {
+      "case" : 749,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_721"
+   },
+   {
+      "case" : 750,
+      "rating" : -0.12,
+      "tier" : "cold",
+      "video_id" : "vid_722"
+   },
+   {
+      "case" : 751,
+      "rating" : 4.4,
+      "tier" : "warm",
+      "video_id" : "vid_723"
+   },
+   {
+      "case" : 752,
+      "rating" : 0.36,
+      "tier" : "cold",
+      "video_id" : "vid_724"
+   },
+   {
+      "case" : 753,
+      "rating" : 0.21,
+      "tier" : "cold",
+      "video_id" : "vid_725"
+   },
+   {
+      "case" : 754,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_726"
+   },
+   {
+      "case" : 755,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_727"
+   },
+   {
+      "case" : 756,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_728"
+   },
+   {
+      "case" : 757,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_729"
+   },
+   {
+      "case" : 758,
+      "rating" : -0.16,
+      "tier" : "cold",
+      "video_id" : "vid_730"
+   },
+   {
+      "case" : 759,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_731"
+   },
+   {
+      "case" : 760,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_732"
+   },
+   {
+      "case" : 761,
+      "rating" : -12.68,
+      "tier" : "cold",
+      "video_id" : "vid_733"
+   },
+   {
+      "case" : 762,
+      "rating" : 71.14,
+      "tier" : "hot",
+      "video_id" : "promo_734"
+   },
+   {
+      "case" : 763,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_735"
+   },
+   {
+      "case" : 764,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_736"
+   },
+   {
+      "case" : 765,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_737"
+   },
+   {
+      "case" : 766,
+      "rating" : -0.06,
+      "tier" : "cold",
+      "video_id" : "vid_738"
+   },
+   {
+      "case" : 767,
+      "rating" : 3.3,
+      "tier" : "warm",
+      "video_id" : "vid_739"
+   },
+   {
+      "case" : 768,
+      "rating" : -3.35,
+      "tier" : "cold",
+      "video_id" : "vid_740"
+   },
+   {
+      "case" : 769,
+      "rating" : -1002765.41,
+      "tier" : "cold",
+      "video_id" : "vid_741"
+   },
+   {
+      "case" : 770,
+      "rating" : 1.11,
+      "tier" : "warm",
+      "video_id" : "vid_742"
+   },
+   {
+      "case" : 771,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_743"
+   },
+   {
+      "case" : 772,
+      "rating" : 1.25,
+      "tier" : "warm",
+      "video_id" : "vid_744"
+   },
+   {
+      "case" : 773,
+      "rating" : 22.26,
+      "tier" : "hot",
+      "video_id" : "vid_745"
+   },
+   {
+      "case" : 774,
+      "rating" : -1086403.47,
+      "tier" : "cold",
+      "video_id" : "vid_746"
+   },
+   {
+      "case" : 775,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_747"
+   },
+   {
+      "case" : 776,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_748"
+   },
+   {
+      "case" : 777,
+      "rating" : 0.27,
+      "tier" : "cold",
+      "video_id" : "vid_749"
+   },
+   {
+      "case" : 778,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_750"
+   },
+   {
+      "case" : 779,
+      "rating" : 0.45,
+      "tier" : "cold",
+      "video_id" : "vid_751"
+   },
+   {
+      "case" : 780,
+      "rating" : 4.66,
+      "tier" : "warm",
+      "video_id" : "promo_752"
+   },
+   {
+      "case" : 781,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_753"
+   },
+   {
+      "case" : 782,
+      "rating" : -0.73,
+      "tier" : "cold",
+      "video_id" : "vid_754"
+   },
+   {
+      "case" : 783,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_755"
+   },
+   {
+      "case" : 784,
+      "rating" : -3,
+      "tier" : "cold",
+      "video_id" : "vid_756"
+   },
+   {
+      "case" : 785,
+      "rating" : -1.67,
+      "tier" : "cold",
+      "video_id" : "vid_757"
+   },
+   {
+      "case" : 786,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_758"
+   },
+   {
+      "case" : 787,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_759"
+   },
+   {
+      "case" : 788,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_760"
+   },
+   {
+      "case" : 789,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_761"
+   },
+   {
+      "case" : 790,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_762"
+   },
+   {
+      "case" : 791,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_763"
+   },
+   {
+      "case" : 792,
+      "rating" : 0.04,
+      "tier" : "cold",
+      "video_id" : "vid_764"
+   },
+   {
+      "case" : 793,
+      "rating" : 0.33,
+      "tier" : "cold",
+      "video_id" : "vid_765"
+   },
+   {
+      "case" : 794,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_766"
+   },
+   {
+      "case" : 795,
+      "rating" : 2.1,
+      "tier" : "warm",
+      "video_id" : "vid_767"
+   },
+   {
+      "case" : 796,
+      "rating" : 0.69,
+      "tier" : "cold",
+      "video_id" : "vid_768"
+   },
+   {
+      "case" : 797,
+      "rating" : 3.28,
+      "tier" : "warm",
+      "video_id" : "vid_769"
+   },
+   {
+      "case" : 798,
+      "rating" : -0.01,
+      "tier" : "cold",
+      "video_id" : "vid_770"
+   },
+   {
+      "case" : 799,
+      "rating" : 0.42,
+      "tier" : "cold",
+      "video_id" : "vid_771"
+   },
+   {
+      "case" : 800,
+      "rating" : 0.09,
+      "tier" : "cold",
+      "video_id" : "vid_772"
+   },
+   {
+      "case" : 801,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_773"
+   },
+   {
+      "case" : 802,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_774"
+   },
+   {
+      "case" : 803,
+      "rating" : 1.83,
+      "tier" : "warm",
+      "video_id" : "vid_775"
+   },
+   {
+      "case" : 804,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_776"
+   },
+   {
+      "case" : 805,
+      "rating" : 0.17,
+      "tier" : "cold",
+      "video_id" : "vid_777"
+   },
+   {
+      "case" : 806,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_778"
+   },
+   {
+      "case" : 807,
+      "rating" : 2.14,
+      "tier" : "warm",
+      "video_id" : "vid_779"
+   },
+   {
+      "case" : 808,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_780"
+   },
+   {
+      "case" : 809,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_781"
+   },
+   {
+      "case" : 810,
+      "rating" : 4.85,
+      "tier" : "warm",
+      "video_id" : "promo_782"
+   },
+   {
+      "case" : 811,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_783"
+   },
+   {
+      "case" : 812,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_784"
+   },
+   {
+      "case" : 813,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_785"
+   },
+   {
+      "case" : 814,
+      "rating" : -343.01,
+      "tier" : "cold",
+      "video_id" : "vid_786"
+   },
+   {
+      "case" : 815,
+      "rating" : 1.2,
+      "tier" : "warm",
+      "video_id" : "vid_787"
+   },
+   {
+      "case" : 816,
+      "rating" : 0.7,
+      "tier" : "cold",
+      "video_id" : "vid_788"
+   },
+   {
+      "case" : 817,
+      "rating" : 1.27,
+      "tier" : "warm",
+      "video_id" : "vid_789"
+   },
+   {
+      "case" : 818,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_790"
+   },
+   {
+      "case" : 819,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_791"
+   },
+   {
+      "case" : 820,
+      "rating" : 4.67,
+      "tier" : "warm",
+      "video_id" : "vid_792"
+   },
+   {
+      "case" : 821,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_793"
+   },
+   {
+      "case" : 822,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_794"
+   },
+   {
+      "case" : 823,
+      "rating" : 0.13,
+      "tier" : "cold",
+      "video_id" : "vid_795"
+   },
+   {
+      "case" : 824,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_796"
+   },
+   {
+      "case" : 825,
+      "rating" : 0.4,
+      "tier" : "cold",
+      "video_id" : "vid_797"
+   },
+   {
+      "case" : 826,
+      "rating" : 2.9,
+      "tier" : "warm",
+      "video_id" : "vid_798"
+   },
+   {
+      "case" : 827,
+      "rating" : 10.97,
+      "tier" : "hot",
+      "video_id" : "vid_799"
+   },
+   {
+      "case" : 828,
+      "rating" : 0.83,
+      "tier" : "cold",
+      "video_id" : "vid_800"
+   },
+   {
+      "case" : 829,
+      "rating" : 4.19,
+      "tier" : "warm",
+      "video_id" : "vid_801"
+   },
+   {
+      "case" : 830,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_802"
+   },
+   {
+      "case" : 831,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_803"
+   },
+   {
+      "case" : 832,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_804"
+   },
+   {
+      "case" : 833,
+      "rating" : 2.58,
+      "tier" : "warm",
+      "video_id" : "vid_805"
+   },
+   {
+      "case" : 834,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_806"
+   },
+   {
+      "case" : 835,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_807"
+   },
+   {
+      "case" : 836,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_808"
+   },
+   {
+      "case" : 837,
+      "rating" : 0.34,
+      "tier" : "cold",
+      "video_id" : "vid_809"
+   },
+   {
+      "case" : 838,
+      "rating" : -29.89,
+      "tier" : "cold",
+      "video_id" : "vid_810"
+   },
+   {
+      "case" : 839,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_811"
+   },
+   {
+      "case" : 840,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_812"
+   },
+   {
+      "case" : 841,
+      "rating" : -44.67,
+      "tier" : "cold",
+      "video_id" : "vid_813"
+   },
+   {
+      "case" : 842,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_814"
+   },
+   {
+      "case" : 843,
+      "rating" : 13.83,
+      "tier" : "hot",
+      "video_id" : "vid_815"
+   },
+   {
+      "case" : 844,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_816"
+   },
+   {
+      "case" : 845,
+      "rating" : 6.82,
+      "tier" : "hot",
+      "video_id" : "vid_817"
+   },
+   {
+      "case" : 846,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_818"
+   },
+   {
+      "case" : 847,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_819"
+   },
+   {
+      "case" : 848,
+      "rating" : 0.27,
+      "tier" : "cold",
+      "video_id" : "vid_820"
+   },
+   {
+      "case" : 849,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_821"
+   },
+   {
+      "case" : 850,
+      "rating" : 0.99,
+      "tier" : "cold",
+      "video_id" : "vid_822"
+   },
+   {
+      "case" : 851,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_823"
+   },
+   {
+      "case" : 852,
+      "rating" : -4.17,
+      "tier" : "cold",
+      "video_id" : "vid_824"
+   },
+   {
+      "case" : 853,
+      "rating" : 8.11,
+      "tier" : "hot",
+      "video_id" : "vid_825"
+   },
+   {
+      "case" : 854,
+      "rating" : 0.72,
+      "tier" : "cold",
+      "video_id" : "vid_826"
+   },
+   {
+      "case" : 855,
+      "rating" : 1.75,
+      "tier" : "warm",
+      "video_id" : "vid_827"
+   },
+   {
+      "case" : 856,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_828"
+   },
+   {
+      "case" : 857,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_829"
+   },
+   {
+      "case" : 858,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_830"
+   },
+   {
+      "case" : 859,
+      "rating" : 0.21,
+      "tier" : "cold",
+      "video_id" : "vid_831"
+   },
+   {
+      "case" : 860,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_832"
+   },
+   {
+      "case" : 861,
+      "rating" : 0.84,
+      "tier" : "cold",
+      "video_id" : "vid_833"
+   },
+   {
+      "case" : 862,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_834"
+   },
+   {
+      "case" : 863,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_835"
+   },
+   {
+      "case" : 864,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_836"
+   },
+   {
+      "case" : 865,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_837"
+   },
+   {
+      "case" : 866,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_838"
+   },
+   {
+      "case" : 867,
+      "rating" : -0.71,
+      "tier" : "cold",
+      "video_id" : "vid_839"
+   },
+   {
+      "case" : 868,
+      "rating" : 1.19,
+      "tier" : "warm",
+      "video_id" : "vid_840"
+   },
+   {
+      "case" : 869,
+      "rating" : -2.36,
+      "tier" : "cold",
+      "video_id" : "vid_841"
+   },
+   {
+      "case" : 870,
+      "rating" : 3.87,
+      "tier" : "warm",
+      "video_id" : "promo_842"
+   },
+   {
+      "case" : 871,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_843"
+   },
+   {
+      "case" : 872,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_844"
+   },
+   {
+      "case" : 873,
+      "rating" : -2.91,
+      "tier" : "cold",
+      "video_id" : "vid_845"
+   },
+   {
+      "case" : 874,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_846"
+   },
+   {
+      "case" : 875,
+      "rating" : 0.9,
+      "tier" : "cold",
+      "video_id" : "vid_847"
+   },
+   {
+      "case" : 876,
+      "rating" : 1.03,
+      "tier" : "warm",
+      "video_id" : "vid_848"
+   },
+   {
+      "case" : 877,
+      "rating" : 10.83,
+      "tier" : "hot",
+      "video_id" : "vid_849"
+   },
+   {
+      "case" : 878,
+      "rating" : 0.43,
+      "tier" : "cold",
+      "video_id" : "vid_850"
+   },
+   {
+      "case" : 879,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_851"
+   },
+   {
+      "case" : 880,
+      "rating" : 0.23,
+      "tier" : "cold",
+      "video_id" : "vid_852"
+   },
+   {
+      "case" : 881,
+      "rating" : 7.68,
+      "tier" : "hot",
+      "video_id" : "vid_853"
+   },
+   {
+      "case" : 882,
+      "rating" : 0.4,
+      "tier" : "cold",
+      "video_id" : "vid_854"
+   },
+   {
+      "case" : 883,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_855"
+   },
+   {
+      "case" : 884,
+      "rating" : 2.94,
+      "tier" : "warm",
+      "video_id" : "vid_856"
+   },
+   {
+      "case" : 885,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_857"
+   },
+   {
+      "case" : 886,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_858"
+   },
+   {
+      "case" : 887,
+      "rating" : -287.64,
+      "tier" : "cold",
+      "video_id" : "vid_859"
+   },
+   {
+      "case" : 888,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_860"
+   },
+   {
+      "case" : 889,
+      "rating" : -0.03,
+      "tier" : "cold",
+      "video_id" : "vid_861"
+   },
+   {
+      "case" : 890,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_862"
+   },
+   {
+      "case" : 891,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_863"
+   },
+   {
+      "case" : 892,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_864"
+   },
+   {
+      "case" : 893,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_865"
+   },
+   {
+      "case" : 894,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_866"
+   },
+   {
+      "case" : 895,
+      "rating" : 13.69,
+      "tier" : "hot",
+      "video_id" : "promo_867"
+   },
+   {
+      "case" : 896,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_868"
+   },
+   {
+      "case" : 897,
+      "rating" : 0.6,
+      "tier" : "cold",
+      "video_id" : "vid_869"
+   },
+   {
+      "case" : 898,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_870"
+   },
+   {
+      "case" : 899,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_871"
+   },
+   {
+      "case" : 900,
+      "rating" : 1.99,
+      "tier" : "warm",
+      "video_id" : "vid_872"
+   },
+   {
+      "case" : 901,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_873"
+   },
+   {
+      "case" : 902,
+      "rating" : -3.93,
+      "tier" : "cold",
+      "video_id" : "vid_874"
+   },
+   {
+      "case" : 903,
+      "rating" : 0.72,
+      "tier" : "cold",
+      "video_id" : "vid_875"
+   },
+   {
+      "case" : 904,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_876"
+   },
+   {
+      "case" : 905,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_877"
+   },
+   {
+      "case" : 906,
+      "rating" : 6.15,
+      "tier" : "hot",
+      "video_id" : "promo_878"
+   },
+   {
+      "case" : 907,
+      "rating" : 2.09,
+      "tier" : "warm",
+      "video_id" : "vid_879"
+   },
+   {
+      "case" : 908,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_880"
+   },
+   {
+      "case" : 909,
+      "rating" : 0.31,
+      "tier" : "cold",
+      "video_id" : "vid_881"
+   },
+   {
+      "case" : 910,
+      "rating" : 7.72,
+      "tier" : "hot",
+      "video_id" : "vid_882"
+   },
+   {
+      "case" : 911,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_883"
+   },
+   {
+      "case" : 912,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_884"
+   },
+   {
+      "case" : 913,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_885"
+   },
+   {
+      "case" : 914,
+      "rating" : 0.04,
+      "tier" : "cold",
+      "video_id" : "vid_886"
+   },
+   {
+      "case" : 915,
+      "rating" : 2.35,
+      "tier" : "warm",
+      "video_id" : "vid_887"
+   },
+   {
+      "case" : 916,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_888"
+   },
+   {
+      "case" : 917,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_889"
+   },
+   {
+      "case" : 918,
+      "rating" : -0.27,
+      "tier" : "cold",
+      "video_id" : "vid_890"
+   },
+   {
+      "case" : 919,
+      "rating" : -3.85,
+      "tier" : "cold",
+      "video_id" : "vid_891"
+   },
+   {
+      "case" : 920,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_892"
+   },
+   {
+      "case" : 921,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_893"
+   },
+   {
+      "case" : 922,
+      "rating" : 0.37,
+      "tier" : "cold",
+      "video_id" : "vid_894"
+   },
+   {
+      "case" : 923,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_895"
+   },
+   {
+      "case" : 924,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_896"
+   },
+   {
+      "case" : 925,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_897"
+   },
+   {
+      "case" : 926,
+      "rating" : -0.19,
+      "tier" : "cold",
+      "video_id" : "vid_898"
+   },
+   {
+      "case" : 927,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_899"
+   },
+   {
+      "case" : 928,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_900"
+   },
+   {
+      "case" : 929,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_901"
+   },
+   {
+      "case" : 930,
+      "rating" : -1.5,
+      "tier" : "cold",
+      "video_id" : "vid_902"
+   },
+   {
+      "case" : 931,
+      "rating" : 0.06,
+      "tier" : "cold",
+      "video_id" : "vid_903"
+   },
+   {
+      "case" : 932,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_904"
+   },
+   {
+      "case" : 933,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_905"
+   },
+   {
+      "case" : 934,
+      "rating" : 4.22,
+      "tier" : "warm",
+      "video_id" : "vid_906"
+   },
+   {
+      "case" : 935,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_907"
+   },
+   {
+      "case" : 936,
+      "rating" : 0.76,
+      "tier" : "cold",
+      "video_id" : "vid_908"
+   },
+   {
+      "case" : 937,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_909"
+   },
+   {
+      "case" : 938,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_910"
+   },
+   {
+      "case" : 939,
+      "rating" : -0.21,
+      "tier" : "cold",
+      "video_id" : "vid_911"
+   },
+   {
+      "case" : 940,
+      "rating" : 0.4,
+      "tier" : "cold",
+      "video_id" : "vid_912"
+   },
+   {
+      "case" : 941,
+      "rating" : -880.38,
+      "tier" : "cold",
+      "video_id" : "vid_913"
+   },
+   {
+      "case" : 942,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_914"
+   },
+   {
+      "case" : 943,
+      "rating" : -0.53,
+      "tier" : "cold",
+      "video_id" : "vid_915"
+   },
+   {
+      "case" : 944,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_916"
+   },
+   {
+      "case" : 945,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_917"
+   },
+   {
+      "case" : 946,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_918"
+   },
+   {
+      "case" : 947,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_919"
+   },
+   {
+      "case" : 948,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_920"
+   },
+   {
+      "case" : 949,
+      "rating" : -12.86,
+      "tier" : "cold",
+      "video_id" : "vid_921"
+   },
+   {
+      "case" : 950,
+      "rating" : -1.35,
+      "tier" : "cold",
+      "video_id" : "vid_922"
+   },
+   {
+      "case" : 951,
+      "rating" : -0.04,
+      "tier" : "cold",
+      "video_id" : "vid_923"
+   },
+   {
+      "case" : 952,
+      "rating" : 1.35,
+      "tier" : "warm",
+      "video_id" : "vid_924"
+   },
+   {
+      "case" : 953,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_925"
+   },
+   {
+      "case" : 954,
+      "rating" : 4.36,
+      "tier" : "warm",
+      "video_id" : "promo_926"
+   },
+   {
+      "case" : 955,
+      "rating" : 32.08,
+      "tier" : "hot",
+      "video_id" : "vid_927"
+   },
+   {
+      "case" : 956,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_928"
+   },
+   {
+      "case" : 957,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_929"
+   },
+   {
+      "case" : 958,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_930"
+   },
+   {
+      "case" : 959,
+      "rating" : -4.06,
+      "tier" : "cold",
+      "video_id" : "vid_931"
+   },
+   {
+      "case" : 960,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_932"
+   },
+   {
+      "case" : 961,
+      "rating" : 0.12,
+      "tier" : "cold",
+      "video_id" : "vid_933"
+   },
+   {
+      "case" : 962,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_934"
+   },
+   {
+      "case" : 963,
+      "rating" : 0.42,
+      "tier" : "cold",
+      "video_id" : "vid_935"
+   },
+   {
+      "case" : 964,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_936"
+   },
+   {
+      "case" : 965,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_937"
+   },
+   {
+      "case" : 966,
+      "rating" : 0.42,
+      "tier" : "cold",
+      "video_id" : "vid_938"
+   },
+   {
+      "case" : 967,
+      "rating" : 1.22,
+      "tier" : "warm",
+      "video_id" : "vid_939"
+   },
+   {
+      "case" : 968,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_940"
+   },
+   {
+      "case" : 969,
+      "rating" : -0.02,
+      "tier" : "cold",
+      "video_id" : "vid_941"
+   },
+   {
+      "case" : 970,
+      "rating" : -7795.24,
+      "tier" : "cold",
+      "video_id" : "vid_942"
+   },
+   {
+      "case" : 971,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_943"
+   },
+   {
+      "case" : 972,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_944"
+   },
+   {
+      "case" : 973,
+      "rating" : 0.14,
+      "tier" : "cold",
+      "video_id" : "vid_945"
+   },
+   {
+      "case" : 974,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_946"
+   },
+   {
+      "case" : 975,
+      "rating" : 7.31,
+      "tier" : "hot",
+      "video_id" : "vid_947"
+   },
+   {
+      "case" : 976,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_948"
+   },
+   {
+      "case" : 977,
+      "rating" : -54.86,
+      "tier" : "cold",
+      "video_id" : "vid_949"
+   },
+   {
+      "case" : 978,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_950"
+   },
+   {
+      "case" : 979,
+      "rating" : 1.79,
+      "tier" : "warm",
+      "video_id" : "vid_951"
+   },
+   {
+      "case" : 980,
+      "rating" : 0.17,
+      "tier" : "cold",
+      "video_id" : "vid_952"
+   },
+   {
+      "case" : 981,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_953"
+   },
+   {
+      "case" : 982,
+      "rating" : 2.46,
+      "tier" : "warm",
+      "video_id" : "vid_954"
+   },
+   {
+      "case" : 983,
+      "rating" : 0.07,
+      "tier" : "cold",
+      "video_id" : "vid_955"
+   },
+   {
+      "case" : 984,
+      "rating" : -0.15,
+      "tier" : "cold",
+      "video_id" : "vid_956"
+   },
+   {
+      "case" : 985,
+      "rating" : -87.97,
+      "tier" : "cold",
+      "video_id" : "vid_957"
+   },
+   {
+      "case" : 986,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_958"
+   },
+   {
+      "case" : 987,
+      "rating" : 13.06,
+      "tier" : "hot",
+      "video_id" : "vid_959"
+   },
+   {
+      "case" : 988,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_960"
+   },
+   {
+      "case" : 989,
+      "rating" : 8.76,
+      "tier" : "hot",
+      "video_id" : "promo_961"
+   },
+   {
+      "case" : 990,
+      "rating" : 0.33,
+      "tier" : "cold",
+      "video_id" : "vid_962"
+   },
+   {
+      "case" : 991,
+      "rating" : 3.24,
+      "tier" : "warm",
+      "video_id" : "vid_963"
+   },
+   {
+      "case" : 992,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_964"
+   },
+   {
+      "case" : 993,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_965"
+   },
+   {
+      "case" : 994,
+      "rating" : 0.37,
+      "tier" : "cold",
+      "video_id" : "vid_966"
+   },
+   {
+      "case" : 995,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_967"
+   },
+   {
+      "case" : 996,
+      "rating" : -0.86,
+      "tier" : "cold",
+      "video_id" : "vid_968"
+   },
+   {
+      "case" : 997,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_969"
+   },
+   {
+      "case" : 998,
+      "rating" : -0.23,
+      "tier" : "cold",
+      "video_id" : "vid_970"
+   },
+   {
+      "case" : 999,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_971"
+   },
+   {
+      "case" : 1000,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_972"
+   },
+   {
+      "case" : 1001,
+      "rating" : -43.48,
+      "tier" : "cold",
+      "video_id" : "vid_973"
+   },
+   {
+      "case" : 1002,
+      "rating" : -18.03,
+      "tier" : "cold",
+      "video_id" : "vid_974"
+   },
+   {
+      "case" : 1003,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_975"
+   },
+   {
+      "case" : 1004,
+      "rating" : 0.03,
+      "tier" : "cold",
+      "video_id" : "vid_976"
+   },
+   {
+      "case" : 1005,
+      "rating" : 0.37,
+      "tier" : "cold",
+      "video_id" : "vid_977"
+   },
+   {
+      "case" : 1006,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_978"
+   },
+   {
+      "case" : 1007,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_979"
+   },
+   {
+      "case" : 1008,
+      "rating" : 0.02,
+      "tier" : "cold",
+      "video_id" : "vid_980"
+   },
+   {
+      "case" : 1009,
+      "rating" : 0.01,
+      "tier" : "cold",
+      "video_id" : "vid_981"
+   },
+   {
+      "case" : 1010,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_982"
+   },
+   {
+      "case" : 1011,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_983"
+   },
+   {
+      "case" : 1012,
+      "rating" : -866.97,
+      "tier" : "cold",
+      "video_id" : "vid_984"
+   },
+   {
+      "case" : 1013,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_985"
+   },
+   {
+      "case" : 1014,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_986"
+   },
+   {
+      "case" : 1015,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_987"
+   },
+   {
+      "case" : 1016,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_988"
+   },
+   {
+      "case" : 1017,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_989"
+   },
+   {
+      "case" : 1018,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_990"
+   },
+   {
+      "case" : 1019,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_991"
+   },
+   {
+      "case" : 1020,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_992"
+   },
+   {
+      "case" : 1021,
+      "rating" : 2.08,
+      "tier" : "warm",
+      "video_id" : "vid_993"
+   },
+   {
+      "case" : 1022,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_994"
+   },
+   {
+      "case" : 1023,
+      "rating" : 3,
+      "tier" : "warm",
+      "video_id" : "promo_995"
+   },
+   {
+      "case" : 1024,
+      "rating" : 0,
+      "tier" : "cold",
+      "video_id" : "vid_996"
+   },
+   {
+      "case" : 1025,
+      "rating" : 0.05,
+      "tier" : "cold",
+      "video_id" : "vid_997"
+   },
+   {
+      "case" : 1026,
+      "rating" : 5.32,
+      "tier" : "hot",
+      "video_id" : "vid_998"
+   },
+   {
+      "case" : 1027,
+      "rating" : 0.31,
+      "tier" : "cold",
+      "video_id" : "vid_999"
+   }
+]
