@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  golden-master:
+    # The golden outputs must come from the legacy code itself, not from the port.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Regenerate with the legacy Perl code and compare
+        run: |
+          perl -v | head -2
+          perl legacy/bin/golden.pl < tests/golden/inputs.json > /tmp/outputs.json
+          diff -u tests/golden/outputs.json /tmp/outputs.json
